@@ -28,8 +28,9 @@ The enemies will always find a way to the princess.
 
 SCREENSHOTS
 
-![1](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/1.JPG)
-![2](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/2.JPG)
-![3](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/3.JPG)
-![4](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/4.JPG)
-![5](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/5.JPG)
+![1](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/1.jpg?raw=true)
+![2](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/2.jpg?raw=true)
+![3](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/3.jpg?raw=true)
+![4](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/4.jpg?raw=true)
+![5](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/SCREENSHOTS/5.jpg?raw=true)
+
