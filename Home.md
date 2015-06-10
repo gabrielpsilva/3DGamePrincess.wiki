@@ -27,8 +27,8 @@ The enemies will always find a way to the princess.
 
 
 SCREENSHOTS
-![3dgameprincessets1](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets1.jpg)
-![](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets1.jpg)
+[3dgameprincessets1](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets1.jpg)
+![3dgameprincessets2](https://github.com/gabrielpsilva/3DGamePrincess/blob/master/Assets/Resources/peach_splash.png)
 ![](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets2.jpg)
 ![](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets3.jpg)
 ![](https://eguardassets.ga/lib/exe/fetch.php/3dgameprincessets4.jpg)
